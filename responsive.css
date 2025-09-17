@@ -1,0 +1,254 @@
+@media (max-width: 1150px) {
+    .home h1 {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 1100px) {
+
+    nav {
+        gap: 4em;
+    }
+
+    nav a {
+        font-size: 16px;
+    }
+
+    header button {
+        font-size: 15px;
+        padding: 5px 10px;
+        border-radius: 10px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+
+    .logo img {
+        width: 35px;
+        margin-left: 8px;
+        margin-right: 8px;
+    }
+
+    .home h1 {
+        font-size: 30px;
+    }
+
+    .home h1 span {
+        font-size: 40px;
+    }
+
+    .img2 {
+        width: 350px;
+        height: 350px;
+    }
+
+    .card-container {
+        justify-content: center;
+    }
+
+    .card-container>* {
+        width: 48%;
+    }
+}
+
+@media (max-width: 1050px) {
+
+    .home {
+        justify-content: center;
+    }
+
+    .homr h1 span {
+        letter-spacing: 15px;
+    }
+
+    .contact {
+        flex-direction: column;
+        gap: 2em;
+    }
+
+    .map {
+        width: 80%;
+    }
+
+    .contact-content {
+        width: 80%;
+        align-items: center;
+        justify-content: center;
+        padding-left: 0;
+    }
+}
+
+
+@media (max-width: 900px) {
+
+    header {
+        padding: 2%;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    header button {
+        font-size: 12px;
+        padding: 3px 7px;
+        border-radius: 5px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .logo img {
+        width: 30px;
+        margin-left: 5px;
+        margin-right: 5px;
+    }
+
+    .home h1 {
+        font-size: 25px;
+        letter-spacing: 14px;
+    }
+
+    .home h1 .span1 {
+        font-size: 50px;
+        letter-spacing: 25px;
+    }
+
+    .img2 {
+        height: 300px;
+        width: 300px;
+    }
+
+    .test-container {
+        flex-direction: column;
+        width: 80%;
+        align-items: center;
+    }
+
+    .test-container .test-card {
+        width: 90%;
+    }
+}
+
+@media(max-width: 890px) {
+    .card-container>* {
+        width: 45%;
+    }
+}
+
+@media (max-width: 760px) {
+    .home {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: auto;
+        gap: 2em;
+        padding-top: 85px;
+    }
+
+    .img2 {
+        order: 1;
+    }
+
+    .home h1 {
+        order: 2;
+        text-align: center;
+        font-size: 40px;
+    }
+
+    nav {
+        gap: 2em;
+    }
+
+    header button {
+        font-size: 10px;
+    }
+
+    .logo {
+        font-size: 17px;
+    }
+
+    .logo img {
+        width: 30px;
+        margin-left: 5px;
+        margin-right: 5px;
+    }
+}
+
+
+
+@media (max-width: 700px) {
+    nav a {
+        font-size: 14px;
+    }
+
+    nav {
+        gap: 1.5em;
+    }
+}
+
+@media (max-width: 550px) {
+    nav {
+        flex-direction: column;
+        background: rgb(232, 219, 219);
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        gap: 1em;
+        padding: 10px;
+        overflow: hidden;
+        max-height: 0;
+        opacity: 0;
+        transition: max-height 0.5s ease, opacity 0.5s ease;
+    }
+
+    nav a {
+        border: 1px solid gray;
+        padding: 10px;
+        font-size: 20px;
+    }
+
+    header button {
+        display: none;
+    }
+
+    .menu {
+        display: block;
+    }
+
+    .nav-bar.active {
+        max-height: 300px;
+        opacity: 1;
+    }
+
+    .card-container>* {
+        width: 80%;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .logo img {
+        width: 35px;
+    }
+
+    .home .img2 {
+        height: 250px;
+        width: 250px;
+    }
+
+    .home h1 {
+        font-size: 30px;
+        letter-spacing: 5px;
+    }
+
+    .home h1 .span1 {
+        font-size: 35px;
+        letter-spacing: 20px;
+    }
+}
